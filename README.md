@@ -12,7 +12,7 @@ I use AI coding agents extensively, but writing code is only a small part of tha
 
 ## How I actually build things
 
-I probably spend more time discussing, questioning and refining a feature than actually implementing it.
+I probably spend more time discussing, questioning and refining a feature than actually implementing it. Mostly because we don't want to spend more than what we have (100% bootstraped) and because I understand that setting the use cases, edge cases & guardrails to the coding agent is what helps me achieve great results when in the process of software engineering. 
 Before building something, I like to understand:
 
 - What problem are we solving, and is it actually worth solving?
