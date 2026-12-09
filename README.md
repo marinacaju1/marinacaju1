@@ -12,8 +12,9 @@ I use AI coding agents extensively, but writing code is only a small part of tha
 
 ## How I actually build things
 
-I probably spend more time discussing, questioning and refining a feature than actually implementing it. Mostly because we don't want to spend more than what we have (100% bootstraped) and because I understand that setting the use cases, edge cases & guardrails to the coding agent is what helps me achieve great results when in the process of software engineering. 
-Before building something, I like to understand:
+I probably spend more time discussing, questioning and refining a feature than actually implementing it - and I hear that's the correct path, so I think we're doing alright. But also, this is mostly due to me not wanting to spend more than what I currently have (100% bootstraped) and because I understand that setting the use cases, edge cases & guardrails to the coding agent is what helps me achieve great results when in the process of software engineering. 
+
+Before actually producing code, I usually try to *answer these questions in a spec file*: 
 
 - What problem are we solving, and is it actually worth solving?
 - What behavior are we trying to influence?
@@ -25,7 +26,8 @@ Before building something, I like to understand:
 - How will we know if it actually worked?
 
 I use AI as a thinking partner throughout this process, not just as a coding tool. I challenge its recommendations, ask it to investigate the existing codebase, compare implementation alternatives and identify risks before moving forward.
-Sometimes, the best outcome of these conversations is deciding **not to build something at all.**
+
+Sometimes, the best outcome of these conversations is deciding *not to build something at all.*
 
 ## From idea to implementation
 
@@ -49,13 +51,14 @@ That's why product analytics, instrumentation and post-release validation are su
 
 ## My everyday toolkit
 
-Claude Code · OpenAI Codex · GitHub · React Native · Expo · TypeScript · NestJS · AWS · DynamoDB · Firebase · PostHog · SQL
-I'm not a software engineer by background, and I don't pretend to be one. But I genuinely enjoy understanding technical problems, exploring solutions and becoming a better product person through that process.
+Claude Code · OpenAI Codex · GitHub · React Native · Expo · TypeScript · NestJS · AWS · ElasticSearch · DynamoDB · Firebase · PostHog · SQL 
+I'm not a software engineer by background, and I don't pretend to be one. But I genuinely enjoy understanding technical problems, exploring how to build things and becoming a better product person through that process.
+
 
 ## Outside Meza
 
-I also lead B2B and B2C product initiatives at Offerwise / Norstat, working on AI-powered products, consumer experimentation, monetization, integrations and operational scalability.
-I'm particularly interested in the intersection of customer experience, business strategy and technology — and how challenging established assumptions can lead to better outcomes for all three.
+I also lead B2B and B2C product initiatives at Norstat Americas, working on AI-powered products, consumer experimentation, monetization, integrations and operational scalability.
+I'm particularly interested in working where customer experience, business strategy and technology meet — and how challenging established assumptions can lead to better outcomes for all three.
 
 ## About my GitHub activity
 
