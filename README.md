@@ -1,7 +1,9 @@
 # Hey, I'm Marina but most people call me Caju.
 
 I'm a Product Manager, co-founder, and a naturally curious person who spends a lot of time questioning why things work the way they do, and if they could work better.
-I've spent the past nine years working across operations, product and technology. Somewhere along the way, I became increasingly interested not only in defining what we should build, but also in understanding how things are actually built.
+I've spent the past nine years working across operations, product and technology. 
+
+Somewhere along the way, I became increasingly interested not only in defining what we should build, but also in understanding how things are actually built.
 
 ## What I'm building
 
